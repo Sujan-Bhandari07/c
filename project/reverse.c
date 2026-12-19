@@ -14,7 +14,7 @@ int main(){
         s=(s*10)+r;
         n=n/10;
     }
-    printf("\n The reverse of %d is %d.",dup,s);
+    printf("\n The reverse of %d is %d.\n",dup,s);
 
     
 

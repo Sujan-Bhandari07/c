@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=240&section=header&text=C%20Programming%20Practice&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Fundamentals.%20Problem-solving.%20Logical%20thinking.&descSize=20&descAlignY=60" alt="C Programming Practice"/>
 
 <a href="https://github.com/Sujan-Bhandari07/c">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4FF&center=true&vCenter=true&width=760&height=45&lines=Simple+C+programs+for+learning;Arrays+%C2%B7+2D+Arrays+%C2%B7+Matrices;Prime+%C2%B7+Palindrome+%C2%B7+Armstrong+%C2%B7+Fibonacci;Beginner-friendly+practice+problems" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4FF&center=true&vCenter=true&width=760&height=45&lines=Simple+C+programs+for+learning;Prime+%C2%B7+Palindrome+%C2%B7+Armstrong+%C2%B7+Sum;Arrays%3A+Sorting+%C2%B7+Searching+%C2%B7+2D+Sum;Beginner-friendly+practice+problems" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -26,7 +26,7 @@
 
 ## About
 
-This repository contains C practice problems and their solutions. The programs are written for learning, so they are kept simple, readable, and beginner-friendly. Each problem focuses on one idea so you can understand it, run it, and then modify it yourself.
+This repository contains C practice problems and their solutions. The programs are written for learning, so they are kept simple, readable, and beginner-friendly. Each problem focuses on one idea so you can understand it, run it, and then modify it yourself. New problems are added as I learn.
 
 ```c
 #include <stdio.h>
@@ -41,25 +41,21 @@ int main(void) {
 
 <table>
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/-Basics-0EA5E9?style=for-the-badge&logo=c&logoColor=white" alt="Basics"/><br/>
       <sub>I/O, operators, conditions, loops</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/-Arrays-8B5CF6?style=for-the-badge&logo=c&logoColor=white" alt="Arrays"/><br/>
-      <sub>1D arrays, searching, sorting</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/-2D%20Arrays-EC4899?style=for-the-badge&logo=c&logoColor=white" alt="2D Arrays"/><br/>
-      <sub>Rows, columns, traversal</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/-Matrix-F59E0B?style=for-the-badge&logo=c&logoColor=white" alt="Matrix"/><br/>
-      <sub>Add, multiply, transpose</sub>
-    </td>
-    <td align="center" width="20%">
+    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/-Numbers-16A34A?style=for-the-badge&logo=c&logoColor=white" alt="Numbers"/><br/>
       <sub>Prime, palindrome, Armstrong</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Arrays-8B5CF6?style=for-the-badge&logo=c&logoColor=white" alt="Arrays"/><br/>
+      <sub>Sorting and searching</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-2D%20Arrays-EC4899?style=for-the-badge&logo=c&logoColor=white" alt="2D Arrays"/><br/>
+      <sub>Matrix print and sum</sub>
     </td>
   </tr>
 </table>
@@ -70,54 +66,69 @@ int main(void) {
 
 ## Problems Included
 
-### Basics and Number Programs
+### Number Programs
 
-| # | Problem | Concept |
-|:-:|:--|:--|
-| 1 | Sum of two numbers | Input and output, arithmetic |
-| 2 | Sum of digits | Loops, modulus |
-| 3 | Even or odd | Conditions |
-| 4 | Factorial | Loops |
-| 5 | Fibonacci series | Loops, sequences |
-| 6 | Prime number check | Loops, conditions |
-| 7 | Prime numbers in a range | Nested loops |
-| 8 | Palindrome number | Reversing digits |
-| 9 | Palindrome string | Strings, two pointers |
-| 10 | Armstrong number | Digits, powers (`<math.h>`) |
-| 11 | Reverse a number | Loops, modulus |
-| 12 | GCD and LCM | Loops, Euclid's algorithm |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Sum-0EA5E9?style=for-the-badge&logo=c&logoColor=white" alt="Sum"/>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Palindrome-8B5CF6?style=for-the-badge&logo=c&logoColor=white" alt="Palindrome"/>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Armstrong%20Number-F59E0B?style=for-the-badge&logo=c&logoColor=white" alt="Armstrong number"/>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://img.shields.io/badge/-Prime%20Number-16A34A?style=for-the-badge&logo=c&logoColor=white" alt="Prime number"/>
+    </td>
+  </tr>
+</table>
 
-### Arrays (1D)
+| # | Problem | File | Concept |
+|:-:|:--|:--|:--|
+| 1 | Sum of numbers from 1 to 100 | `project/sumOfNumbers.c` | Loops, arithmetic |
+| 2 | Sum of digits | `project/sumOfDigit.c` | Loops, modulus |
+| 3 | Sum of a four-digit number | `four.c`, `sum.c` | Input and output, arithmetic |
+| 4 | Even or odd | `project/evenOrOdd.c` | Conditions |
+| 5 | Divisible by 5 and 7 | `project/divisibleOrNot.c` | Conditions |
+| 6 | Reverse a four-digit number | `project/reverse.c`, `reverse.c` | Loops, modulus |
+| 7 | Palindrome number | `project/palindromeOrNot.c` | Reversing digits |
+| 8 | Armstrong number | `project/armstrongOrNot.c` | Digits, powers |
+| 9 | Prime number check | `project/primeOrNot.c` | Loops, conditions |
+| 10 | Prime numbers from 1 to 100 | `project/primeNumbers.c` | Nested loops |
+| 11 | Fibonacci series | `project/fibonnacciIterative.c` | Loops, sequences |
+| 12 | Harmonic series | `project/harmonic.c` | Loops, fractions |
+| 13 | Multiplication table | `project/multiplicationUser.c`, `project/multiplictaionTable.c` | Loops |
+| 14 | Leap years from 1900 to 2000 | `project/leapYear.c` | Conditions |
+| 15 | Days to years, months, and days | `project/convertDaysToYears.c` | Arithmetic |
+| 16 | Number patterns | `project/pattern1.c`, `project/pattern2.c` | Nested loops |
 
-| # | Problem | Concept |
-|:-:|:--|:--|
-| 1 | Sum and average of array elements | Traversal |
-| 2 | Largest and smallest element | Comparison |
-| 3 | Reverse an array | Two pointers |
-| 4 | Linear search | Searching |
-| 5 | Binary search | Searching on sorted data |
-| 6 | Bubble sort | Sorting |
-| 7 | Count even and odd elements | Conditions in loops |
-| 8 | Remove duplicates | Nested loops |
-| 9 | Second largest element | Tracking values |
+### Arrays
 
-### 2D Arrays and Matrices
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/-Sorting%20(1D%20Array)-EC4899?style=for-the-badge&logo=c&logoColor=white" alt="Sorting a 1D array"/>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/-Searching%20(1D%20Array)-06B6D4?style=for-the-badge&logo=c&logoColor=white" alt="Searching a 1D array"/>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/-Sum%20(2D%20Array)-F97316?style=for-the-badge&logo=c&logoColor=white" alt="Sum of a 2D array"/>
+    </td>
+  </tr>
+</table>
 
-| # | Problem | Concept |
-|:-:|:--|:--|
-| 1 | Read and print a 2D array | Nested loops |
-| 2 | Sum of all elements | Traversal |
-| 3 | Row-wise and column-wise sum | Indexing |
-| 4 | Matrix addition | Element-wise operations |
-| 5 | Matrix subtraction | Element-wise operations |
-| 6 | Matrix multiplication | Triple nested loops |
-| 7 | Transpose of a matrix | Swapping indices |
-| 8 | Diagonal sum (main and secondary) | Index patterns |
-| 9 | Check for identity matrix | Conditions |
-| 10 | Check for symmetric matrix | Comparison with transpose |
-| 11 | Upper and lower triangular matrix | Index conditions |
+| # | Problem | File | Concept |
+|:-:|:--|:--|:--|
+| 1 | Sort a 1D array | `project/array/sorting.c` | Arrays, nested loops |
+| 2 | Sort an array in descending order | `project/array/descArray.c` | Arrays, comparison |
+| 3 | Sequential search in a 1D array | `project/array/sequentialSearch.c` | Arrays, traversal |
+| 4 | Read and print a 2×2 matrix | `project/array/multiDimensionalArray/matrix.c` | 2D arrays, nested loops |
+| 5 | Sum of two matrices | `project/array/multiDimensionalArray/matrixSum.c` | 2D arrays, element-wise addition |
 
-And other basic C programs.
+Smaller warm-up programs (`a.c`, `b.c`, `swap.c`, `post.c`, `month.c`, `celciustofarenheit.c`, `secondtomin.c`) cover input, output, swapping, and unit conversion.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
@@ -125,23 +136,19 @@ And other basic C programs.
 
 ## Suggested Folder Structure
 
-Keeping programs grouped by topic makes the repository easy to browse.
-
 ```text
 c/
-├── basics/
-│   ├── sum.c
-│   ├── prime.c
-│   ├── palindrome.c
-│   └── armstrong.c
-├── arrays/
-│   ├── largest_element.c
-│   ├── reverse_array.c
-│   └── bubble_sort.c
-├── matrix/
-│   ├── matrix_addition.c
-│   ├── matrix_multiplication.c
-│   └── transpose.c
+├── project/
+│   ├── primeOrNot.c
+│   ├── palindromeOrNot.c
+│   ├── armstrongOrNot.c
+│   ├── sumOfNumbers.c
+│   └── array/
+│       ├── sorting.c
+│       ├── sequentialSearch.c
+│       └── multiDimensionalArray/
+│           ├── matrix.c
+│           └── matrixSum.c
 └── README.md
 ```
 
@@ -227,11 +234,17 @@ int main(void) {
 
 ## Roadmap
 
-- [x] Basic number programs (sum, prime, palindrome, Armstrong)
-- [ ] 1D array programs
-- [ ] 2D array programs
-- [ ] Matrix operations
-- [ ] String programs
+- [x] Sum
+- [x] Palindrome
+- [x] Armstrong number
+- [x] Prime number
+- [x] Fibonacci series
+- [x] Sorting a 1D array
+- [x] Searching in a 1D array
+- [x] Sum of two matrices
+- [ ] Matrix multiplication
+- [ ] Transpose of a matrix
+- [ ] Strings
 - [ ] Pointers
 - [ ] Structures and file handling
 - [ ] Recursion
